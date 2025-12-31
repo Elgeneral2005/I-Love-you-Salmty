@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Memories</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Satisfy&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="memories-page">
+    
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container" id="heartsContainer"></div>
+    
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1 class="page-title">Our Memories 💕</h1>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="memories-container">
+        
+        <!-- Music Section -->
+        <section class="memory-section" id="musicSection" data-timeline-position="20%">
+            <div class="memory-card music-card">
+                <div class="card-icon">🎵</div>
+                <h2 class="card-title">Our Song</h2>
+                <p class="card-subtitle">The melody of our love</p>
+                
+                <div class="music-player">
+                    <div class="album-art">
+                        <div class="vinyl-disc" id="vinylDisc">
+                            <div class="vinyl-center"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="music-info">
+                        <p class="song-title">Esmy</p>
+                        <p class="artist-name">Adham Seliman</p>
+                    </div>
+                    
+                    <div class="player-controls">
+                        <button class="play-button" id="playButton">
+                            <span class="play-icon">▶</span>
+                        </button>
+                        
+                        <div class="progress-container">
+                            <div class="progress-bar" id="progressBar">
+                                <div class="progress-fill" id="progressFill"></div>
+                            </div>
+                            <!-- ✅ ADDED THIS MISSING SECTION FOR THE COUNTER -->
+                            <div class="time-info" style="font-size: 0.8rem; color: rgba(255,255,255,0.7); margin-top: 5px; text-align: right; font-family: 'Raleway', sans-serif;">
+                                <span id="musicCurrentTime">0:00</span> / <span id="musicDuration">0:00</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Audio Element -->
+                    <audio id="musicAudio" loop>
+                        <source src="assets/audio/song.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Timer Section -->
+        <section class="memory-section" id="timerSection" data-timeline-position="35%">
+            <div class="memory-card timer-card">
+                <div class="card-icon">🫂</div>
+                <h2 class="card-title">Our Journey</h2>
+                <p class="card-subtitle">We have been together for</p>
+                
+                <div class="timer-display">
+                    <div class="timer-unit">
+                        <div class="timer-number" id="days">000</div>
+                        <div class="timer-label">Days</div>
+                    </div>
+                    <div class="timer-separator">:</div>
+                    <div class="timer-unit">
+                        <div class="timer-number" id="hours">00</div>
+                        <div class="timer-label">Hours</div>
+                    </div>
+                    <div class="timer-separator">:</div>
+                    <div class="timer-unit">
+                        <div class="timer-number" id="minutes">00</div>
+                        <div class="timer-label">Minutes</div>
+                    </div>
+                    <div class="timer-separator">:</div>
+                    <div class="timer-unit">
+                        <div class="timer-number" id="seconds">00</div>
+                        <div class="timer-label">Seconds</div>
+                    </div>
+                </div>
+                
+                <p class="timer-start-date">Since February 4, 2024</p>
+            </div>
+        </section>
+        
+        <!-- Moon Phase Section -->
+        <section class="memory-section" id="moonSection" data-timeline-position="50%">
+            <div class="memory-card moon-card">
+                <div class="card-icon">🌙</div>
+                <h2 class="card-title">Under This Moon</h2>
+                <p class="card-subtitle">Our story began</p>
+                
+                <div class="moon-display">
+                    <div class="moon-phase" id="moonPhase">
+                        <div class="moon-shadow"></div>
+                    </div>
+                    <p class="moon-name" id="moonName">Waning Crescent</p>
+                    <p class="moon-date">February 4, 2024</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Memory 1: Holding Hands -->
+        <section class="memory-section" id="photoSection1" data-timeline-position="65%">
+            <div class="memory-card photo-card">
+                <div class="card-icon">🤝</div>
+                <h2 class="card-title">Hand in Hand</h2>
+                <p class="card-subtitle">I never want to let go</p>
+                
+                <div class="polaroid-frame">
+                    <div class="polaroid-photo">
+                        <!-- Make sure hand.jpg is in assets/images/ -->
+                        <img src="assets/images/hand.jpg" alt="Holding Hands">
+                    </div>
+                    <div class="polaroid-caption">
+                        <p>Your hand fits perfectly in mine ❤️</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Photo Section 2 (Optional - Add if you have memory2.jpg) -->
+        <section class="memory-section" id="photoSection2" data-timeline-position="72%">
+            <div class="memory-card photo-card">
+                <div class="card-icon">📸</div>
+                <h2 class="card-title">Our Adventure</h2>
+                <p class="card-subtitle">Making memories together</p>
+                
+                <div class="polaroid-frame">
+                    <div class="polaroid-photo">
+                        <img src="assets/images/memory2.jpg" alt="Our Adventure">
+                    </div>
+                    <div class="polaroid-caption">
+                        <p>Exploring the world with you 🌍</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Memory 2: Favorite Gift -->
+        <section class="memory-section" id="photoSection2" data-timeline-position="72%">
+            <div class="memory-card photo-card">
+                <div class="card-icon">🎁</div>
+                <h2 class="card-title">My Favorite Gift</h2>
+                <p class="card-subtitle">The best thing I've ever received</p>
+                
+                <div class="polaroid-frame">
+                    <div class="polaroid-photo">
+                        <!-- Make sure gift.jpg is in assets/images/ -->
+                        <img src="assets/images/gift.jpg" alt="My Favorite Gift">
+                    </div>
+                    <div class="polaroid-caption">
+                        <p>I cherish this more than words can say ✨</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Voice Message Section -->
+        <section class="memory-section" id="voiceSection" data-timeline-position="80%">
+            <div class="memory-card voice-card">
+                <div class="card-icon">🎙️</div>
+                <h2 class="card-title">For Your Ears Only</h2>
+                <p class="card-subtitle">A message to the one who owns my heart</p>
+                
+                <div class="voice-player">
+                    <div class="voice-visual">
+                        <div class="waveform" id="waveform">
+                            <span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span>
+                            <span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span>
+                            <span class="wave-bar"></span><span class="wave-bar"></span>
+                        </div>
+                    </div>
+                    
+                    <div class="voice-controls">
+                        <button class="voice-play-button" id="voicePlayButton">
+                            <span class="play-icon">▶</span>
+                        </button>
+                        <div class="voice-progress" id="voiceProgress">
+                            <div class="voice-progress-fill" id="voiceProgressFill"></div>
+                        </div>
+                        <span class="voice-duration" id="voiceDuration">0:00</span>
+                    </div>
+                    
+                    <p class="voice-note">Click play to hear my message 💕</p>
+                    
+                    <audio id="voiceAudio">
+                        <source src="assets/audio/voice.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Next Button -->
+        <button class="next-button visible" id="nextButton">
+            Final Message →
+        </button>
+        
+    </div>
+    
+    <!-- JavaScript -->
+    <script src="js/skeleton.js"></script>
+    <script src="js/memories.js"></script>
+    <script src="js/cursor.js"></script>
+    <script src="js/tooltips.js"></script>
+    <script src="js/reveal-animations.js"></script>
+    <script src="js/performance.js"></script>
+    <script src="js/sparkles.js"></script>
+    <script src="js/easter-egg.js"></script>
+    <script src="js/protection.js"></script>
+    <script src="js/encouragement.js"></script>
+    <script src="js/transitions.js"></script>
+    <script src="js/scroll-progress.js"></script>
+    <script src="js/music.js"></script>
+</body>
+</html>
